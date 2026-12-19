@@ -61,6 +61,16 @@ class SettingsFragment : PreferenceFragmentCompat() {
         translationContributorsPreference = findPreference("translation_contributors")!!
         useSystemColorPreference = findPreference(KEY_USE_SYSTEM_COLOR)!!
 
+        findPreference<Preference>("miftah_center")?.setOnPreferenceClickListener {
+            startActivity(
+                android.content.Intent(
+                    requireContext(),
+                    moe.shizuku.manager.miftah.MiftahCenterActivity::class.java
+                )
+            )
+            true
+        }
+
         val componentName = ComponentName(context.packageName, BootCompleteReceiver::class.java.name)
 
         startOnBootPreference.isChecked = context.packageManager.isComponentEnabled(componentName)

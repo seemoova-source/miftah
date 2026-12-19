@@ -13,8 +13,8 @@ android {
     namespace 'moe.shizuku.manager'
     defaultConfig {
         applicationId "com.seemoova.miftah"
-        versionCode 1360001
-        versionName "13.6.0-miftah.1"
+        versionCode 1360002
+        versionName "13.6.0-miftah.2"
         externalNativeBuild {
             cmake {
                 arguments '-DANDROID_STL=none'

@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
 
+    <Preference
+        android:key="miftah_center"
+        android:summary="٢٥ أداة تحكم حقيقية من جوه التطبيق"
+        android:title="مركز المِفتاح" />
+
     <PreferenceCategory
         android:key="startup"
         android:title="@string/settings_startup">
