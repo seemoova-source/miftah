@@ -1,0 +1,6 @@
+# ninja log v7
+4	312	1797722632746259864	CMakeFiles/rish.dir/main.cpp.o	148259020a84e170
+5	1245	1797722632749573752	CMakeFiles/rish.dir/pts.cpp.o	311c0c55f211e41c
+312	1770	1797722633057038848	CMakeFiles/rish.dir/rikka_rish_RishTerminal.cpp.o	7adf08646db41dc8
+1246	2123	1797722633986259864	CMakeFiles/rish.dir/rikka_rish_RishHost.cpp.o	747b50f6957fc17c
+2124	2506	1797722634866259864	/tmp/shizuku/api/rish/build/intermediates/cxx/Debug/2574t552/obj/x86/librish.so	5511af00d6aa77ed

@@ -1,0 +1,3 @@
+/tmp/shizuku/api/rish/.cxx/Debug/2574t552/armeabi-v7a/CMakeFiles/rish.dir
+/tmp/shizuku/api/rish/.cxx/Debug/2574t552/armeabi-v7a/CMakeFiles/edit_cache.dir
+/tmp/shizuku/api/rish/.cxx/Debug/2574t552/armeabi-v7a/CMakeFiles/rebuild_cache.dir

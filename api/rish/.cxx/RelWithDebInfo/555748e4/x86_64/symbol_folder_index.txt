@@ -1,0 +1,1 @@
+/tmp/shizuku/api/rish/build/intermediates/cxx/RelWithDebInfo/555748e4/obj/x86_64

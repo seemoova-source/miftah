@@ -1,0 +1,27 @@
+{
+  "buildFiles": [
+    "/tmp/shizuku/api/rish/src/main/cpp/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/workspace/android-sdk/cmake/3.31.0/bin/ninja",
+      "-C",
+      "/tmp/shizuku/api/rish/.cxx/Debug/2574t552/x86",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/workspace/android-sdk/cmake/3.31.0/bin/ninja",
+    "-C",
+    "/tmp/shizuku/api/rish/.cxx/Debug/2574t552/x86",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "rish::@6890427a1f51a3e7e1df": {
+      "artifactName": "rish",
+      "abi": "x86",
+      "output": "/tmp/shizuku/api/rish/build/intermediates/cxx/Debug/2574t552/obj/x86/librish.so",
+      "runtimeFiles": []
+    }
+  }
+}

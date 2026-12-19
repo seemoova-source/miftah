@@ -1,0 +1,26 @@
+[
+{
+  "directory": "/tmp/shizuku/api/rish/.cxx/RelWithDebInfo/555748e4/x86",
+  "command": "/workspace/android-sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --target=i686-none-linux-android24 --sysroot=/workspace/android-sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -Drish_EXPORTS -isystem /home/sandbox/.gradle/caches/8.14/transforms/309c000c987a20b4945e1d0c2007df1b/transformed/libcxx-27.0.12077973/prefab/modules/cxx/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -nostdinc++  -O2 -g -DNDEBUG -fPIC -Werror=format -fdata-sections -ffunction-sections -fno-exceptions -fno-rtti -fno-threadsafe-statics -Os -flto -fvisibility=hidden -fvisibility-inlines-hidden -o CMakeFiles/rish.dir/main.cpp.o -c /tmp/shizuku/api/rish/src/main/cpp/main.cpp",
+  "file": "/tmp/shizuku/api/rish/src/main/cpp/main.cpp",
+  "output": "CMakeFiles/rish.dir/main.cpp.o"
+},
+{
+  "directory": "/tmp/shizuku/api/rish/.cxx/RelWithDebInfo/555748e4/x86",
+  "command": "/workspace/android-sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --target=i686-none-linux-android24 --sysroot=/workspace/android-sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -Drish_EXPORTS -isystem /home/sandbox/.gradle/caches/8.14/transforms/309c000c987a20b4945e1d0c2007df1b/transformed/libcxx-27.0.12077973/prefab/modules/cxx/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -nostdinc++  -O2 -g -DNDEBUG -fPIC -Werror=format -fdata-sections -ffunction-sections -fno-exceptions -fno-rtti -fno-threadsafe-statics -Os -flto -fvisibility=hidden -fvisibility-inlines-hidden -o CMakeFiles/rish.dir/pts.cpp.o -c /tmp/shizuku/api/rish/src/main/cpp/pts.cpp",
+  "file": "/tmp/shizuku/api/rish/src/main/cpp/pts.cpp",
+  "output": "CMakeFiles/rish.dir/pts.cpp.o"
+},
+{
+  "directory": "/tmp/shizuku/api/rish/.cxx/RelWithDebInfo/555748e4/x86",
+  "command": "/workspace/android-sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --target=i686-none-linux-android24 --sysroot=/workspace/android-sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -Drish_EXPORTS -isystem /home/sandbox/.gradle/caches/8.14/transforms/309c000c987a20b4945e1d0c2007df1b/transformed/libcxx-27.0.12077973/prefab/modules/cxx/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -nostdinc++  -O2 -g -DNDEBUG -fPIC -Werror=format -fdata-sections -ffunction-sections -fno-exceptions -fno-rtti -fno-threadsafe-statics -Os -flto -fvisibility=hidden -fvisibility-inlines-hidden -o CMakeFiles/rish.dir/rikka_rish_RishTerminal.cpp.o -c /tmp/shizuku/api/rish/src/main/cpp/rikka_rish_RishTerminal.cpp",
+  "file": "/tmp/shizuku/api/rish/src/main/cpp/rikka_rish_RishTerminal.cpp",
+  "output": "CMakeFiles/rish.dir/rikka_rish_RishTerminal.cpp.o"
+},
+{
+  "directory": "/tmp/shizuku/api/rish/.cxx/RelWithDebInfo/555748e4/x86",
+  "command": "/workspace/android-sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --target=i686-none-linux-android24 --sysroot=/workspace/android-sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -Drish_EXPORTS -isystem /home/sandbox/.gradle/caches/8.14/transforms/309c000c987a20b4945e1d0c2007df1b/transformed/libcxx-27.0.12077973/prefab/modules/cxx/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -nostdinc++  -O2 -g -DNDEBUG -fPIC -Werror=format -fdata-sections -ffunction-sections -fno-exceptions -fno-rtti -fno-threadsafe-statics -Os -flto -fvisibility=hidden -fvisibility-inlines-hidden -o CMakeFiles/rish.dir/rikka_rish_RishHost.cpp.o -c /tmp/shizuku/api/rish/src/main/cpp/rikka_rish_RishHost.cpp",
+  "file": "/tmp/shizuku/api/rish/src/main/cpp/rikka_rish_RishHost.cpp",
+  "output": "CMakeFiles/rish.dir/rikka_rish_RishHost.cpp.o"
+}
+]

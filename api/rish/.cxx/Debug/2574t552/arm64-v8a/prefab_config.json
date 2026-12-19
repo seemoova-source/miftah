@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "prefabPath": "/home/sandbox/.gradle/caches/modules-2/files-2.1/com.google.prefab/cli/2.1.0/aa32fec809c44fa531f01dcfb739b5b3304d3050/cli-2.1.0-all.jar",
+  "packages": [
+    "/home/sandbox/.gradle/caches/8.14/transforms/309c000c987a20b4945e1d0c2007df1b/transformed/libcxx-27.0.12077973/prefab"
+  ]
+}
